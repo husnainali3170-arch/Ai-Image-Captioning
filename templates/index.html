@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>Sentiment AI</title></head>
+<body>
+    <h1>AI Sentiment Analyzer</h1>
+    <form method="POST">
+        <textarea name="text_input" placeholder="Enter text here..."></textarea><br>
+        <button type="submit">Analyze</button>
+    </form>
+
+    {% if result %}
+        <h3>Result: {{ result.label }} (Score: {{ result.score }})</h3>
+    {% endif %}
+    
+    <footer>
+        <p>Built using DistilBERT model from Hugging Face.</p>
+    </footer>
+</body>
+</html>
